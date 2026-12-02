@@ -1,0 +1,26 @@
+{
+  "game_title": "GBU Surfers 3D",
+  "version": "1.0.0",
+  "campus": "Gautam Buddha University, Greater Noida",
+  "lanes": 3,
+  "lighting_modes": [
+    "Day",
+    "Golden Sunset",
+    "Night"
+  ],
+  "racers": [
+    "GBU Sprinter",
+    "Campus Cyclist",
+    "E-Rickshaw",
+    "Dean's Scooter"
+  ],
+  "powerups": [
+    "Canteen Chai Shield",
+    "Library Wi-Fi Magnet",
+    "Jet-Scooter"
+  ],
+  "sabotage_hazards": [
+    "Pari Chowk Traffic Fog",
+    "Library Wi-Fi Lag"
+  ]
+}
